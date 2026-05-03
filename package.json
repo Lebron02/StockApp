@@ -1,0 +1,16 @@
+{
+  "name": "stock-market-api",
+  "version": "1.0.0",
+  "description": "A simplified stock market simulation REST API with high availability",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "migrate": "node src/migrate.js"
+  },
+  "keywords": ["stock", "market", "api", "simulation"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  }
+}
