@@ -1,6 +1,12 @@
-# Stock Market Simulation API
+# 📈 Stock Market Simulation API
 
-A production-ready, highly available REST API that simulates a simplified stock market. Built with Node.js, Express.js, and PostgreSQL, orchestrated via Docker Compose with Nginx load balancing.
+> **A highly available, stateless REST API simulating a simplified stock market.**
+> Built on a *Shared-Nothing* architecture with a strong focus on concurrent transaction safety (Pessimistic Locking). Powered by **Node.js, PostgreSQL, and Nginx**, fully orchestrated with **Docker Compose**.
+
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
 ## Architecture
 
